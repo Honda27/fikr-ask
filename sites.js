@@ -8,7 +8,7 @@ var S=[["أولامي","النواة الرئيسية","https://awlamyhome.blogs
 ["شبكة أولامي","تواصل اجتماعي","https://honda27.github.io/awlami-network/","social"],
 ["فكر","اسأل بالعربي","https://honda27.github.io/fikr-ask/","master"],
 ["أولامي ID","حساب ونقاط","https://honda27.github.io/awlami-id/","master"],
-["ستوديو","إعلانات وبنرات","https://awlamyhome.blogspot.com/p/blog-page_29.html","master"]];
+["أولامي ستوديو","إعلانات وبنرات","https://awlamyhome.blogspot.com/p/blog-page_29.html","master"]];
 var root=document.getElementById("sites");if(!root||!window.__SI)return;
 var ic={};window.__SI.join("").split(";").forEach(function(p){var i=p.indexOf("=");if(i>0)ic[p.slice(0,i)]="data:image/png;base64,"+p.slice(i+1)});
 var h=document.createElement("h2");h.textContent="مواقعنا";root.appendChild(h);
