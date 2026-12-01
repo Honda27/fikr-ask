@@ -29,3 +29,10 @@
 #ask-app .note{font-size:13px;color:var(--mut);text-align:center;margin-top:18px}
 #ask-app .by{text-align:center;margin-top:26px;font-size:13px;letter-spacing:.08em;color:var(--mut)}
 #ask-app .by b{color:var(--gold)}
+#ask-app #sites{margin:22px 0 6px}
+#ask-app .sites-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#ask-app .site{display:flex;align-items:center;gap:10px;min-width:0;padding:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink)}
+#ask-app .site img{width:44px;height:44px;border-radius:10px;flex:none}
+#ask-app .site .st{display:flex;flex-direction:column;min-width:0;line-height:1.35}
+#ask-app .site b{font-size:15px}
+#ask-app .site small{font-size:11px;color:var(--mut);margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;direction:ltr;text-align:right}
